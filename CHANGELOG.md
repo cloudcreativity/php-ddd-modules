@@ -5,6 +5,16 @@ All notable changes to this project will be documented in this file. This projec
 
 ## Unreleased
 
+## [7.0.2] - 2026-12-02
+
+### Added
+
+- CI now runs PHP 8.6 tests.
+
+### Fixed
+
+- Type-hint generator key as `int` for lazy lists.
+
 ## [7.0.1] - 2026-11-19
 
 ### Added
@@ -738,6 +748,8 @@ All notable changes to this project will be documented in this file. This projec
 ## [0.1.0] - 2023-11-18
 
 Initial release.
+
+[7.0.2]: https://github.com/cloudcreativity/php-ddd-modules/compare/v7.0.1...v7.0.2
 
 [7.0.1]: https://github.com/cloudcreativity/php-ddd-modules/compare/v7.0.0...v7.0.1
 
