@@ -26,7 +26,7 @@ trait IsLazyList
     private ?Closure $source = null;
 
     /**
-     * @return Generator<T>
+     * @return Generator<int, T>
      */
     public function getIterator(): Generator
     {
