@@ -16,7 +16,7 @@ use IteratorAggregate;
 
 /**
  * @template TValue
- * @extends IteratorAggregate<TValue>
+ * @extends IteratorAggregate<int, TValue>
  */
 interface LazyList extends IteratorAggregate
 {
